@@ -1,0 +1,65 @@
+*{
+    padding:0;
+    margin: 0;
+}
+
+button{
+    width: 3rem;
+    height: 2rem;
+    background-color: orange;
+    color: white;
+    box-shadow: 1px black;
+
+
+    transition: all 0.3s ease;
+}
+
+button:hover{
+    transform: scale(1.1);
+}
+
+button:active{
+    box-shadow: 1px 1px 1px black;
+    transform: scale(1.2);
+    transition: all 0.1s ease;
+}
+section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: gray;
+    height: 100vh;
+
+}
+
+.tarjeta{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background-color: green;
+    width: 20rem;
+    height: 30rem;
+    gap: 2rem 0;
+    color: white;
+}
+.tarjeta img{
+    width: 80%;
+}
+
+.cantidad{
+    display:flex;
+    justify-content: space-evenly;
+    width: 80%;
+}
+
+.botones{
+
+    display:flex;
+    justify-content: space-evenly;
+    width: 50%;
+
+}
+
+
